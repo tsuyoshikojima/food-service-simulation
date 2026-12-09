@@ -13,7 +13,7 @@ class Chef extends Employee
         $foodNames = [];
 
         foreach($order->getItems() as $item) {
-            $foodNames[] = $item;
+            $foodNames[] = $item->getName();
         }
 
         return "Chef {$this->getName()} cooked " . implode(',', $foodNames) . '.';
