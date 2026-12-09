@@ -15,7 +15,7 @@ PHP 8の基本文法とオブジェクト指向設計の理解を深めること
 ### 1. リポジトリをクローン
 
 ```bash
-git clone https://github.com/<ユーザー名>/food-service-simulation.git
+git clone https://github.com/tsuyoshikojima/food-service-simulation.git
 ```
 
 ### 2. プロジェクトディレクトリに移動
