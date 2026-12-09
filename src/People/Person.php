@@ -10,6 +10,11 @@ abstract class Person
         private string $name,
         private int $age,
         private string $address
-    ){
+    ) {
+    }
+
+    public function getName(): string
+    {
+        return $this->name;
     }
 }

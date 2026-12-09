@@ -17,4 +17,14 @@ abstract class FoodItem
     {
         return static::CATEGORY;    // 呼び出し元のクラス定数を返す
     }
+
+    public function getName(): string
+    {
+        return $this->name;
+    }
+
+    public function getPrice(): float
+    {
+        return $this->price;
+    }
 }
