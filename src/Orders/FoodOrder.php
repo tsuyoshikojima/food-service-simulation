@@ -21,4 +21,15 @@ class FoodOrder
     ) {
         $this->orderTime = new DateTimeImmutable();
     }
+
+    /** @return FoodItem[] */
+    public function getItems(): array
+    {
+        return $this->items;
+    }
+
+    public function getOrderTime(): DateTimeImmutable
+    {
+        return $this->orderTime;
+    }
 }
